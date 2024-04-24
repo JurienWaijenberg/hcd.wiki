@@ -13,7 +13,7 @@ Het is aan ons de taak om een systeem te maken waarmee zij gemakkelijk teksten v
 ## Week 2
 Na het terug luisteren van het eerste gesprek ben ik begonnen met het bedenken van eventuele oplossingen voor Nicolette. Omdat het selecteren van de tekst voor haar lastig is heb ik voor het eerste concept bedacht om een knop toe te voegen per paragraaf. Met deze knop kan je de paragraaf in een keer kopiëren.  
 
-![Schermafbeelding van mijn eerste concept](/images/Eerste-concept.png)
+![Schermafbeelding van mijn eerste concept](https://github.com/JurienWaijenberg/hcd/blob/6221ebb0def6c0b7a1a4c66200523edbb927b8c4/images/Eerste-concept.png)
 
 ### Gesprek 2 
 Tijdens het gesprek heb ik Nicolette mijn demo laten zien. Dit heeft ze ook getest met haar eigen tekentablet. Het kopiëren van de tekst ging haar erg goed af. Ondanks dat het goed werkt vindt ze het niet prettig dat ze niet zelf kan bepalen welke teksts ze precies kan kopiëren.
