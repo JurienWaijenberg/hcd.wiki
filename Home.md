@@ -21,10 +21,34 @@ Tijdens het gesprek heb ik Nicolette mijn demo laten zien. Dit heeft ze ook gete
 Bij de gesprekken met de rest van de groep kwam naar voren dat ze ook veel moeite heeft met het scrollen op de pagina's. Dit komt omdat de brouwser automatisch de scrollbar laat verdwijnen als er niet gescrolled wordt. Daardoor kan zij de scrollbar niet vast pakken met haar tekentablet. Op dit moment gebruikt zij voornamelijk de pijltjes op het toetsenbord. Dit heeft een aantal nadelen. Het toetsenbord zelf is voor Nicolette al lastig te bedienen en daarnaast is dit een hele trage manier om over webpagina's te navigeren.
 
 ## Feedbackgesprek Vasillis
-Tijdens het feedbackgesprek met Vasillis heb ik mijn bevindingen vertelt uit het tweede gesprek met Nicolette. 
+Tijdens het feedbackgesprek met Vasillis heb ik mijn bevindingen vertelt uit het tweede gesprek met Nicolette. Vasillis gaf tijdens dit gesprek de tip om vooral te gaan focussen op het scroll probleem. Dit omdat dit ook erg lastig is voor Nicolette en de meeste in de groep zich focussen om het selecteren en kopiëren van tekst.
+
+Dit ben ik dan ook deze week gaan doen. Met CSS is het vrij gemakkelijk om een scrollbar te stylen zodat hij altijd zichtbaar is. Ook was het niet veel werk om twee knoppen toe te voegen waarmee je door te klikken over de pagina scrolled. Dit heb ik toegevoegd aan de demo website die ik al had, wat goed werkte. Het nadeel is dat dit alleen werkt in de demo die ik heb gemaakt terwijl Nicolette deze oplossing eigenlijk nodig heeft op alle website die ze bezoekt.
+
+Tijdens de gesprekken met andere studenten ben ik er achter gekomen dat het waarschijnlijk niet heel erg lastig is om een eigen chrome extention te maken. Hier ben ik dus onderzoek naar gaan doen. Chrome heeft hier een duidelijke [uitleg pagina](https://developer.chrome.com/docs/extensions/get-started?hl=nl) voor gemaakt waar je vrij snel een basis extention kan downloaden en lokaal kan laten werken in chrome. Dit heb ik zelf ook gebruikt om er achter te komen hoe dit werkt en wat er voor nodig is om het echt te laten werken in je browser.
+
+Na wat uitzoeken en proberen had het voorbeeld van chrome werkend in mijn browser. Omdat een extention niet direct html en css kan toevoegen aan een website heb ik dit opgelost met JavaScript. De extention heeft een manifest.json file waarin wordt gedefinieerd wat de naam, versie, beschrijving van de extention is maar ook welke bestanden er ingeladen moeten worden. Hieronder is te zien met welke code ik mijn JavaScript bestand inlaad. Je geeft dus aan voor welke urls dit van toepassing is en vervolgens welk bestand je wilt inladen.
+
+`
+"content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["scroll.js"]
+    }
+  ]
+`
+
+In het js bestand zelf haalt hij eerst de body op waar hij vervolgens code aan toe voegt. De code bestaat uit een style element om alles te stylen en een divje waar de buttons in zitten. Daarnaast zit er in het zelfde bestand JavaScript waarmee de scroll wordt geregeld. Omdat je niet wilt dat er te veel of te weinig wordt gescrolled op een pagina heb ik gebruikt gemaakt van de onderstaande functie. Wat deze functie doet is dat hij de hoogte van de browser pakt en deze door twee deelt. Dit is het punt waar je naartoe scrolled wanneer je op de knop klikt. Op deze manier creëer je dus een functie waarbij het niet uitmaakt hoe Nicolette haar laptop gebruikt deze altijd naar het juiste punt scrolled zonder content te missen.
+
+`
+function scrollBottom() {
+    window.scrollBy(0, window.innerHeight / 2);
+}
+`
 
 ## Week 3
 ### Gesprek 3
-Testen wat goed werkt en wat niet
+Testen wat goed werkt en wat niet.
 Tijdens dit gesprek heb ik de buttons rechts onderin en de vergrote scrollbar kunnen testen. Tijdens het testen kwam ik erachter dat Nicolette de scrollbar heel gemakkelijk kan bedienen. Ze is erg blij met de oplossing, helemaal omdat dit op alle websites werkt.
 
+Omdat het een chrome extention is werkt dit ook in Edge, de browser die Nicolette gebruikt. Ze kan dus de extentie op haar eigen laptop gebruiken. Na het gesprek heb ik dan ook gevraagd of ze bij het laatste gesprek haar laptop mee kan nemen. 
