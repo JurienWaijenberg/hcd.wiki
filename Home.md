@@ -48,6 +48,9 @@ function scrollBottom() {
 
 ## Week 3
 ### Gesprek 3
+
+![Schermafbeelding van de extention werkend op een website](https://github.com/JurienWaijenberg/hcd/blob/a633f7b0ace3aa0bb98cd83b70c1682552a8c1cf/images/screenshot-extention.png)
+
 Testen wat goed werkt en wat niet.
 Tijdens dit gesprek heb ik de buttons rechts onderin en de vergrote scrollbar kunnen testen. Tijdens het testen kwam ik erachter dat Nicolette de scrollbar heel gemakkelijk kan bedienen. Ze is erg blij met de oplossing, helemaal omdat dit op alle websites werkt.
 
