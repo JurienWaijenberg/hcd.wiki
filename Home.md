@@ -2,6 +2,14 @@
 
 ## De opdracht
 
+Nicolette kan beperkt gebruik maken van haar ledematen. Ze gebruikt een rolstoel om zich te verplaatsen, en op haar computer maakt ze gebruik van spraaksoftware en een tekentablet in plaats van een muis. Dit maakt navigeren lastig omdat ze geen snelkoppelingen kan gebruiken. Nicolette houdt zich veel bezig met toegankelijkheid. Daarnaast organiseerd ze veel voor de buurt en voor andere vrijwilligers. Ze is geoloog van beroep geweest en bezoekt graag natuurkundige wonderen. Ook is ze gepassioneerd door de natuur.
+
+### Knippen en plakken zonder klikken
+
+Voor haar werk leest en deelt Nicolette veel stukken tekst op o.a. de website van de gemeente. Het is belangrijk om hier de juiste stukken uit te kunnen halen en door te kunnen sturen.
+
+Zonder rechtermuisknop of snelkoppeling is knippen en plakken bijna niet mogelijk. Ontwerp een manier om met spraak en tekentablet tekst te navigeren, selecteren, te knippen en te plakken.
+
 ## Week 1
 ### Gesprek 1 
 De eerste week heb ik helaas niet bij kunnen wonen omdat ik ziek was. Gelukkig is het eerste gesprek met Nicolette Besemer opgenomen. Hierdoor heb ik wel meegekregen wat de groep aan haar heeft gevraagd en wat zij graag als oplossing wilt.
@@ -54,11 +62,11 @@ function scrollBottom() {
 Testen wat goed werkt en wat niet.
 Tijdens dit gesprek heb ik de buttons rechts onderin en de vergrote scrollbar kunnen testen. Tijdens het testen kwam ik erachter dat Nicolette de scrollbar heel gemakkelijk kan bedienen. Ze is erg blij met de oplossing, helemaal omdat dit op alle websites werkt.
 
-Omdat het een chrome extention is werkt dit ook in Edge, de browser die Nicolette gebruikt. Ze kan dus de extentie op haar eigen laptop gebruiken. Na het gesprek heb ik dan ook gevraagd of ze bij het laatste gesprek haar laptop mee kan nemen. 
+Omdat het een chrome extention is werkt dit ook in Edge, de browser die Nicolette gebruikt. Ze kan dus de extensie op haar eigen laptop gebruiken. Na het gesprek heb ik dan ook gevraagd of ze bij het laatste gesprek haar laptop mee kan nemen. 
 
 
 ### Feedbackgesprek Eric
-Vrijdag middag heb mijn extentie laten zien aan Eric en vertelt hoe het gesprek/test met Nicolette ging. Het verbaasde hem ook dat ze zo gemakkelijk de scrollbar kon gebruiken. Omdat er nog een week is waaraan ik aan dit project kan werken was de vraag, wat ga ik nu doen. Om het selecteren en kopiëren van tekst toe te voegen is een week een beetje te kort. Eric gaf aan dat ik beter opzoek kan gaan naar verbeter punten binnen de extentie zelf. 
+Vrijdag middag heb mijn extensie laten zien aan Eric en vertelt hoe het gesprek/test met Nicolette ging. Het verbaasde hem ook dat ze zo gemakkelijk de scrollbar kon gebruiken. Omdat er nog een week is waaraan ik aan dit project kan werken was de vraag, wat ga ik nu doen. Om het selecteren en kopiëren van tekst toe te voegen is een week een beetje te kort. Eric gaf aan dat ik beter opzoek kan gaan naar verbeter punten binnen de extensie zelf. 
 
 Aangezien Nicolette zo gemakkelijk de scrollbar kan gebruiken vroeg ik me af of de knoppen nog wel nodig zijn. Aan de andere kant is dit wel een goeie backup voor waneer de scrollbar niet werkt of toch niet altijd even gemakkelijk blijkt te zijn. Het idee was dus om iets toe te voegen waarbij Nicolette zelf kan bepalen of ze de knoppen wel of niet zichtbaar wilt hebben. Dit moet dan uiteraard opgeslagen worden in de localstorage zodat de instelling bewaard blijft. 
 
@@ -68,7 +76,7 @@ Deze toevoeging heb ik helaas niet uit kunnen werken voor het laatste gesprek.
 ### Gesprek 4
 Woensdag 24 april heb ik het laatste feedback gesprek met Nicolette gehad. Tijdens dit gesprek heb ik mijn idee vertelt over het optioneel maken van de knoppen. Dit is iets wat voor haar geen toegevoegde waarde heeft. Ze vindt het erg fijn als deze knoppen gewoon altijd zichtbaar zijn.
 
-Na het gesprek heb ik even de tijd genomen om mijn extentie toe te voegen aan haar laptop. Dit heb ik gelukkig werkend gekregen. 
+Na het gesprek heb ik even de tijd genomen om mijn extensie toe te voegen aan haar laptop. Dit heb ik gelukkig werkend gekregen. 
 
 ## Conclusie
 Ik denk dat dit een erg geslaagd project is geweest. Naast dat het voor mij erg leerzaam is geweest om een keer echt specifiek voor 1 iemand te ontwerpen is het eind product ook iets geworden waar ik trots op kan zijn. Het idee van de opdracht was om een prototype te maken voor Nicolette. Omdat ik me alleen heb gefocust op het scrollen, is er tijd vrij gekomen waardoor ik niet alleen een prototype heb kunnen maken maar ook een werkend product. 
