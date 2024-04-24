@@ -11,10 +11,17 @@ Nicolette maakt gebruik van en tekentablet als muis. Omdat zij haar vingers niet
 Het is aan ons de taak om een systeem te maken waarmee zij gemakkelijk teksten van een website te selecteren en kopiëren. 
 
 ## Week 2
-Na het terug luisteren van het eerste gesprek ben ik begonnen met het bedenken van eventuele oplossingen voor Nicolette. 
+Na het terug luisteren van het eerste gesprek ben ik begonnen met het bedenken van eventuele oplossingen voor Nicolette. Omdat het selecteren van de tekst voor haar lastig is heb ik voor het eerste concept bedacht om een knop toe te voegen per paragraaf. Met deze knop kan je de paragraaf in een keer kopiëren.  
+
+![Schermafbeelding van mijn eerste concept](/images/Eerste-concept.png)
 
 ### Gesprek 2 
-Mijn optie om hele paragraaf te selecteren heeft ze liever niet. Na gesprek met Vasillis gaan focussen op scrollen.
+Tijdens het gesprek heb ik Nicolette mijn demo laten zien. Dit heeft ze ook getest met haar eigen tekentablet. Het kopiëren van de tekst ging haar erg goed af. Ondanks dat het goed werkt vindt ze het niet prettig dat ze niet zelf kan bepalen welke teksts ze precies kan kopiëren.
+
+Bij de gesprekken met de rest van de groep kwam naar voren dat ze ook veel moeite heeft met het scrollen op de pagina's. Dit komt omdat de brouwser automatisch de scrollbar laat verdwijnen als er niet gescrolled wordt. Daardoor kan zij de scrollbar niet vast pakken met haar tekentablet. Op dit moment gebruikt zij voornamelijk de pijltjes op het toetsenbord. Dit heeft een aantal nadelen. Het toetsenbord zelf is voor Nicolette al lastig te bedienen en daarnaast is dit een hele trage manier om over webpagina's te navigeren.
+
+## Feedbackgesprek Vasillis
+Tijdens het feedbackgesprek met Vasillis heb ik mijn bevindingen vertelt uit het tweede gesprek met Nicolette. 
 
 ## Week 3
 ### Gesprek 3
