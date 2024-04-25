@@ -37,22 +37,22 @@ Tijdens de gesprekken met andere studenten ben ik er achter gekomen dat het waar
 
 Na wat uitzoeken en proberen had het voorbeeld van chrome werkend in mijn browser. Omdat een extention niet direct html en css kan toevoegen aan een website heb ik dit opgelost met JavaScript. De extention heeft een manifest.json file waarin wordt gedefinieerd wat de naam, versie, beschrijving van de extention is maar ook welke bestanden er ingeladen moeten worden. Hieronder is te zien met welke code ik mijn JavaScript bestand inlaad. Je geeft dus aan voor welke urls dit van toepassing is en vervolgens welk bestand je wilt inladen.
 
-`
+```json
 "content_scripts": [
     {
       "matches": ["<all_urls>"],
       "js": ["scroll.js"]
     }
   ]
-`
+```
 
 In het js bestand zelf haalt hij eerst de body op waar hij vervolgens code aan toe voegt. De code bestaat uit een style element om alles te stylen en een divje waar de buttons in zitten. Daarnaast zit er in het zelfde bestand JavaScript waarmee de scroll wordt geregeld. Omdat je niet wilt dat er te veel of te weinig wordt gescrolled op een pagina heb ik gebruikt gemaakt van de onderstaande functie. Wat deze functie doet is dat hij de hoogte van de browser pakt en deze door twee deelt. Dit is het punt waar je naartoe scrolled wanneer je op de knop klikt. Op deze manier creëer je dus een functie waarbij het niet uitmaakt hoe Nicolette haar laptop gebruikt deze altijd naar het juiste punt scrolled zonder content te missen.
 
-`
+```js
 function scrollBottom() {
     window.scrollBy(0, window.innerHeight / 2);
 }
-`
+```
 
 ## Week 3
 ### Gesprek 3
